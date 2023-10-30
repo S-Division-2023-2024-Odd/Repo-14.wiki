@@ -19,3 +19,24 @@
 |Cost      |    8    | 
 Justification for Score given : 
 From the above pugh chart it is sufficient to choose design 3 for our need statement because this model provides more benefits as compared to other models. It is most efficient and reliable, it performs faster and it provides more number of prints per minute ; it indicates immediately after the process completion and quickly moves the paper out and gives a  neat print.It consumes less power and has low maintenance.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
