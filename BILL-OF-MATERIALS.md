@@ -11,5 +11,5 @@
  |8 |Sensor| OTS component||1|-|
  |9 |Reservoir |Acrylic sheet|20×20×20cm|1|Laser cutting and bending|
  | 10 |Casing for microcontroller| Acrylic sheet||1|Laser cutting|
-| 12| Switch |OTS component||1|-|
- |13 |Resistor| OTS component||1|-|
+| 11| Switch |OTS component||1|-|
+ |12 |Resistor| OTS component||1|-|
