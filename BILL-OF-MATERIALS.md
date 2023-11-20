@@ -3,8 +3,8 @@
 |-----|-----------|---------------------|-------------|--------|-----------------------|
 |1|DC motor|OTS component||1|-|
 |2|Battery|OTS component||1|-|
-|3|Relay|OTS component||1|-|
-|4 |Arduino| OTS component ||1|-|
+|3|Motor divider|OTS component|Relay|1|-|
+|4 |Microcontroller| OTS component |Arduino Mega 2560|1|-|
 | 5 |Breadboard |OTS component||1|-|
  |6 |Jumper wires| OTS component||20|-|
 | 7 |Screw| OTS component||15|-|
