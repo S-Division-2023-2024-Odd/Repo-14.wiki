@@ -1,0 +1,10 @@
+# 2D Diagram
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/a2e6a55f-b426-4ffe-b2b1-8389c88753cc)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/cc5c5a22-998c-4701-8922-7de91c50f5c1)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/f2f25250-4115-4e9b-a1e6-6a1a5a02ca58)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/bed3832f-ecbb-4bbf-8fef-3326b701d810)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/11235cef-0e96-4c32-a193-3a7c242406c9)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/059c93b7-32d0-4d49-8dce-9a1c3a0a6b00)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/bb03483f-0f16-44da-b3e6-c69b205b92b7)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/a1e990a7-16d1-4c32-a689-0e745b341597)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-14/assets/147791646/d29fce7f-a247-4bc5-9f02-959cb70eab1f)
