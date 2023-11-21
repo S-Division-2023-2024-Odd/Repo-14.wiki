@@ -13,3 +13,4 @@
  | 10 |Casing for microcontroller| Acrylic sheet||1|Laser cutting|
 | 11| Switch |OTS component||1|-|
  |12 |Resistor| OTS component||1|-|
+|13| Adapter| OTS component||1|-|
