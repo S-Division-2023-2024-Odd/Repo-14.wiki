@@ -1,4 +1,4 @@
-
+## BILL OF MATERIALS 
 |SI.No| Part Name |Name of consumable |Specification|Quantity|Fabrication process|
 |-----|-----------|---------------------|-------------|--------|-----------------------|
 |1|DC motor|OTS component||1|-|
