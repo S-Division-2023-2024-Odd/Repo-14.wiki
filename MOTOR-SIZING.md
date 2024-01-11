@@ -1,12 +1,40 @@
 # MOTOR SIZING
-DC MOTOR
-Torque=F*r
-volume of acrylic sheet= 8*10^-6 m^3
-mass of acrylic sheet=9.2*10^-3 kg
-F=mg
-F= 9.2*10^-3*9.81
-F=0.090252N
-T=0.09025*3/0.4
-T= 0.6768N-m or 6.768kg-cm
+DC Motor Selection
 
-Since the torque acting on the dc motor is 6.768kg-cm the dc motor to be used is Tower Pro SG-5010
+Torque = F*r
+Where , F = force 
+        r = radius
+        
+F = umg
+Where , u = coefficient of friction
+        m = mass
+        g = acceleration due to gravity 
+  volume of acrylic sheet = 12.75 cm^3
+  Density of acrylic sheet =1.185g/cm^3
+Mass of acrylic sheet = Density of acrylic sheet * volume of acrylic sheet                                                                                    
+                      = 1.185 * 12.75
+                      = 15.10g
+F = mg
+  = 15.10*980.6
+  = 14798/1000
+  = 14.79 N
+Torque = F*r
+       = 14.79*3
+       = 44.37g-cm
+F = umg
+  = 0.4*15.10*980.6
+  = 5.92 N
+Rated RPM at 10V
+ DC motor to be used Tower Pro SG5010
+ Current = 230mA
+ 
+ Power Supply
+ DC motor 1 = 10V
+ DC motor 2 = 3.5V
+ Current through 10V DC motor = 750mA        
+ Current through 3.5V DC motor = 230mA
+ Factor of safety (FOS) = 1.5        
+ Torque with FOS = 1.5*44.37
+                 = 66.55
+ For 450mA we require 10V Adapter
+ For 230mA we require 3.5V Adapter
