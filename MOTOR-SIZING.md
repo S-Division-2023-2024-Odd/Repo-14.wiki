@@ -19,8 +19,8 @@ F = mg
   = 14798/1000
   = 14.79 N
 Torque = F*r
-       = 14.79*3
-       = 44.37g-cm
+       = 1.479*3
+       = 4.437g-cm
 F = umg
   = 0.4*15.10*980.6
   = 5.92 N
@@ -34,7 +34,7 @@ Rated RPM at 10V
  Current through 10V DC motor = 750mA        
  Current through 3.5V DC motor = 230mA
  Factor of safety (FOS) = 1.5        
- Torque with FOS = 1.5*44.37
-                 = 66.55
+ Torque with FOS = 1.5*4.437
+                 = 6.655g-cm
  For 450mA we require 10V Adapter
  For 230mA we require 3.5V Adapter
