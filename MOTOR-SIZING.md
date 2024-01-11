@@ -1,16 +1,9 @@
 # MOTOR SIZING
 DC Motor Selection
 
-Torque = F*r
-Where , F = force 
-        r = radius
+Torque = F*r Where , F = force r = radius
         
-F = umg
-Where , u = coefficient of friction
-        m = mass
-        g = acceleration due to gravity 
-  volume of acrylic sheet = 12.75 cm^3
-  Density of acrylic sheet =1.185g/cm^3
+F = umg Where , u = coefficient of friction m = mass g = acceleration due to gravity volume of acrylic sheet = 12.75 cm^3 Density of acrylic sheet =1.185g/cm^3 
 Mass of acrylic sheet = Density of acrylic sheet * volume of acrylic sheet                                                                                    
                       = 1.185 * 12.75
                       = 15.10g
