@@ -30,9 +30,8 @@ Rated RPM at 10V
  DC motor 1 = 10V
  DC motor 2 = 3.5V
  Current through 10V DC motor = 750mA        
- Current through 3.5V DC motor = 230mA
  Factor of safety (FOS) = 1.5        
  Torque with FOS = 1.5*0.417
                  = 0.625kg-cm
  For 750mA we require 10V Adapter
- For 230mA we require 3.5V Adapter
+ For 0.625kg-cm torque we require 3.5V Adapter
