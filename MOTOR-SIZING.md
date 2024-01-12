@@ -7,15 +7,16 @@ F = umg Where , u = coefficient of friction m = mass g = acceleration due to gra
 Mass of acrylic sheet = Density of acrylic sheet * volume of acrylic sheet                                                                                    
                       = 1.185 * 12.75
                       = 15.10g
+                      = 0.015kg
 F = mg
-  = 15.10*980.6
-  = 14798/1000
-  = 14.79 N
+  = 0.015*980.6
+  = 1479/1000
+  = 1.479 N
 Torque = F*r
        = 1.479*3
        = 4.437g-cm
 F = umg
-  = 0.4*15.10*980.6
+  = 0.4*0.015*980.6
   = 5.92 N
 Rated RPM at 10V
  DC motor to be used Tower Pro SG5010
