@@ -1,4 +1,4 @@
-# MOTOR SIZING
+# MOTOR SIZING AND ADAPTOR SELECTION 
 DC Motor Selection
 
 Torque = F*r 
