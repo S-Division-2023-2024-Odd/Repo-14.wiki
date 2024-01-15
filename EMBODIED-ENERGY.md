@@ -1,4 +1,4 @@
-# EMBODIED ENERGY
+# Embodied Energy
 |Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|Quantity| T volume(m^3)| T weight(kg)| U Embodied Energy(MJ/Kg)|T Embodied Energy (MJ)|
 |-----------|---------|--------|------------|-----------|----------|--------|-----------------|----------------|------------------------|-----------------|
 |Acrylic sheet|0.45|0.02|0.06|0.0002016|0.090|1|0.0002016|0.0903|177|10.57|
