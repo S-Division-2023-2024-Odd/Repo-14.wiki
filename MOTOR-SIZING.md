@@ -34,4 +34,4 @@ Rated RPM at 10V
  Torque with FOS = 1.5*0.417
                  = 0.625kg-cm
  For 750mA we require 12V Adapter
- For 0.625kg-cm torque we require 3.5RPM DC motor
+ For 0.625kg-cm torque we require 12V Adapter 
