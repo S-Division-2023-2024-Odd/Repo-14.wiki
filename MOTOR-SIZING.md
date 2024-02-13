@@ -19,10 +19,10 @@
   = 0.139N
 # Torque = F*r
        = 0.139*3
-       = 0.417kg-cm
+       = 12.02kg-cm
 # F = umg
-    = 0.5 * 0.0142 * 9.8
-    = 0.068N
+    = 0.5 * 12.02 * 9.8
+    = 7.68N
 # Rated RPM at 10V
  # DC motor to be used Tower Pro SG5010
  
@@ -31,7 +31,7 @@
 #  DC motor 2 = 3.5V
  # Current through 10V DC motor = 750mA        
  # Factor of safety (FOS) = 1.5        
- # Torque with FOS = 1.5*0.417
-                 = 0.625kg-cm
+ # Torque with FOS = 1.5*9.84
+                 = 30.18kg-cm
  # For 750mA we require 12V Adapter
 #  For 0.625kg-cm torque we require 12V Adapter 
