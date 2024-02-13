@@ -27,9 +27,9 @@
  # DC motor to be used Tower Pro SG5010
  
  # Power Supply
-#  DC motor 1 = 10V
-#  DC motor 2 = 3.5V
- # Current through 10V DC motor = 750mA        
+#  DC motor 1 = 10 rpm
+#  DC motor 2 = 3.5 rpm
+ # Current through 10 rpm DC motor = 750mA        
  # Factor of safety (FOS) = 1.5        
  # Torque with FOS = 1.5*9.84
                  = 30.18kg-cm
